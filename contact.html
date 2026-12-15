@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>運送與預約｜zipp cozy 配送說明、軟裝諮詢與常見問題</title>
+  <meta name="description" content="查看 zipp cozy 透明運費、大型易碎專車與無電梯公寓樓層費標準，線上預約軟裝設計師諮詢服務，並快速解答木紋色差、免釘牆與 VIP 常見問題。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="./index.html">
+        zipp cozy<span class="brand-logo__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主導覽列">
+        <a class="nav-link" href="./index.html">首頁</a>
+        <a class="nav-link" href="./proposals.html">佈置提案</a>
+        <a class="nav-link" href="./shop.html">精選商品</a>
+        <a class="nav-link is-active" href="./contact.html" aria-current="page">運送與預約</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="開啟購物車">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+            <path d="M6 6L5 3H2"></path>
+          </svg>
+          <span>購物車</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="開啟導覽選單">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Shipping, Booking &amp; Support</span>
+        <h1 class="page-banner__title">配送說明與軟裝預約</h1>
+        <p class="page-banner__desc">
+          公開透明的宅配、易碎品專車與無電梯公寓搬運標準，讓每一次下單都安心；若你需要設計師協助規劃空間，也可透過下方小巧表單預約諮詢。
+        </p>
+      </div>
+    </section>
+
+    <!-- 區塊一：透明配送與運費規則 -->
+    <section class="section section--compact" id="shipping">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Shipping Policy</span>
+            <h2 class="section-title">配送與運費標準</h2>
+            <p class="section-desc">購物車系統會依品項自動試算一般宅配或大型／易碎專車門檻，不收隱藏包裝費。</p>
+          </div>
+        </div>
+
+        <div class="shipping-grid">
+          <article class="info-card">
+            <span class="info-card__tag">Standard Delivery</span>
+            <h3 class="info-card__title">一般選物宅配</h3>
+            <p class="info-card__price">NT$ 120 <span>／滿 NT$ 2,500 免運</span></p>
+            <ul class="info-card__list">
+              <li>• 適用層架、織品、小型花器與夾式燈具</li>
+              <li>• 現貨商品 2–3 個工作天內寄出</li>
+              <li>• 自創品牌預購款 7–14 個工作天出貨</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__tag">Large &amp; Fragile</span>
+            <h3 class="info-card__title">大型暖木家具／易碎專車</h3>
+            <p class="info-card__price">NT$ 350 <span>／滿 NT$ 8,000 免運</span></p>
+            <ul class="info-card__list">
+              <li>• 適用邊櫃、茶几、玻璃燈罩、掛鏡與大型植栽</li>
+              <li>• 多層防撞角材與蜂巢緩衝加強包裝</li>
+              <li>• 簽收日起 48 小時內提供開箱破損免費補寄</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__tag">Stair Carry</span>
+            <h3 class="info-card__title">無電梯公寓樓層搬運費</h3>
+            <p class="info-card__price">NT$ 100 <span>／每層（3 樓含以上）</span></p>
+            <ul class="info-card__list">
+              <li>• 1–2 樓免收樓層搬運費</li>
+              <li>• 3 樓（含）以上大型家具由專人協助搬運上樓</li>
+              <li>• 結帳抽屜可預先勾選，出貨前簡訊聯繫時段</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="shipping-notice">
+          <strong>安心收貨提醒：</strong>木紋與陶釉品項在不同居家光源下可能有些微色差，下單前可對照官網各單品與提案之「燈具色溫標示（2700K 暖黃光 / 4000K 自然光）」。易碎品開箱時建議全程錄影，以利破損快速理賠。
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊二：軟裝佈置諮詢表單 + 品牌聯絡方式 -->
+    <section class="section section--surface section--compact" id="booking">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Soft Furnishing Consultation</span>
+            <h2 class="section-title">軟裝佈置諮詢預約</h2>
+            <p class="section-desc">針對小宅首購、工作室改造或空間陳設瓶頸，提供設計師 1 對 1 諮詢與到府佈置規劃。</p>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="form-card" id="bookingCard">
+            <form id="bookingForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label class="form-label" for="bookingName">姓名<span class="req">*</span></label>
+                  <input class="form-control" type="text" id="bookingName" name="name" placeholder="請輸入您的稱呼" required>
+                  <span class="field-error" id="err-bookingName" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="bookingEmail">聯絡 Email<span class="req">*</span></label>
+                  <input class="form-control" type="email" id="bookingEmail" name="email" placeholder="name@example.com" required>
+                  <span class="field-error" id="err-bookingEmail" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="bookingPhone">LINE ID 或聯絡電話<span class="req">*</span></label>
+                  <input class="form-control" type="text" id="bookingPhone" name="phone" placeholder="例如 0912-345-678 或 @lineid" required>
+                  <span class="field-error" id="err-bookingPhone" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="bookingSpace">空間類型與坪數<span class="req">*</span></label>
+                  <select class="form-control" id="bookingSpace" name="space" required>
+                    <option value="">請選擇空間條件</option>
+                    <option value="6–10 坪租屋套房">6–10 坪租屋套房</option>
+                    <option value="15–22 坪首購小宅">15–22 坪首購小宅</option>
+                    <option value="個人工作室與商業空間">個人工作室與商業空間</option>
+                  </select>
+                  <span class="field-error" id="err-bookingSpace" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="bookingBudget">預計軟裝預算<span class="req">*</span></label>
+                  <select class="form-control" id="bookingBudget" name="budget" required>
+                    <option value="">請選擇預算範圍</option>
+                    <option value="10,000 元以下（局部角落佈置）">10,000 元以下（局部角落佈置）</option>
+                    <option value="10,000–35,000 元（整區改造）">10,000–35,000 元（整區改造）</option>
+                    <option value="35,000 元以上（全室軟裝規劃）">35,000 元以上（全室軟裝規劃）</option>
+                  </select>
+                  <span class="field-error" id="err-bookingBudget" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="bookingSlot">期望諮詢時段<span class="req">*</span></label>
+                  <select class="form-control" id="bookingSlot" name="slot" required>
+                    <option value="">請選擇方便聯繫時段</option>
+                    <option value="平日白天 10:00–17:00">平日白天 10:00–17:00</option>
+                    <option value="平日晚上 18:30–21:00">平日晚上 18:30–21:00</option>
+                    <option value="週末下午 13:00–18:00">週末下午 13:00–18:00</option>
+                  </select>
+                  <span class="field-error" id="err-bookingSlot" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="bookingNotes">風格偏好與需求簡述（選填）</label>
+                  <textarea class="form-control" id="bookingNotes" name="notes" placeholder="例如：租屋處不能釘牆、需要適合居家拍攝的客廳角落、偏好深胡桃木色等"></textarea>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <button type="submit" class="btn btn--primary btn--full">送出軟裝諮詢預約</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <aside class="contact-sidebar" id="channels">
+            <div class="info-card">
+              <span class="info-card__tag">Direct Channels</span>
+              <h3 class="info-card__title">聯絡方式與官方社群</h3>
+              <p class="section-desc" style="margin-top: 4px; font-size: 13px;">
+                有任何商品尺寸、色溫搭配或團購合作疑問，歡迎透過以下管道聯繫。
+              </p>
+
+              <div class="contact-channel-list">
+                <div class="contact-channel">
+                  <span>Instagram</span>
+                  <strong>@zippcozy.home</strong>
+                </div>
+                <div class="contact-channel">
+                  <span>Facebook</span>
+                  <strong>zipp cozy 居家軟裝選物</strong>
+                </div>
+                <div class="contact-channel">
+                  <span>官方 LINE</span>
+                  <strong>@zippcozy</strong>
+                </div>
+                <div class="contact-channel">
+                  <span>客服 Email</span>
+                  <strong>hello@zippcozy.tw</strong>
+                </div>
+                <div class="contact-channel">
+                  <span>客服回覆時段</span>
+                  <strong>週一至週五 10:00–18:00</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-card__tag">Lighting Guide</span>
+              <h3 class="info-card__title">色溫對照小提醒</h3>
+              <ul class="info-card__list">
+                <li>• <strong>2700K 暖黃光</strong>：最能襯托焦糖胡桃木與奶油百褶燈罩的復古溫潤感。</li>
+                <li>• <strong>3000K 柔暖光</strong>：適合客廳與書桌拍攝，兼顧暖意與色彩準確度。</li>
+                <li>• <strong>4000K 自然暖白</strong>：適合工作室會客區，呈現真實木紋與植栽翠綠。</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊三：常見問題 FAQ 手風琴 -->
+    <section class="section section--compact" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Frequently Asked Questions</span>
+            <h2 class="section-title">常見問題</h2>
+            <p class="section-desc">整理下單前最常詢問的 5 個問題，點擊標題即可展開完整說明。</p>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <article class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Q1. 暖木商品實品會不會有色差？該如何對照官網燈具色溫？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              不同螢幕顯色與居家照明色溫皆可能造成細微視覺差異。zipp cozy 每件商品外層均標註木色色點（淺原木／暖焦糖／深胡桃），且於佈置提案與商品詳情註明對應燈具色溫（如 2700K 暖黃光、3000K 柔暖光或 4000K 自然暖白），建議對照家中主要燈源挑選，即可大幅避免木色打架。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Q2. 租屋處不能釘牆鑽孔，有推薦免釘牆的商品或佈置提案嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              有的！我們在精選商品卡片上直接標註「免釘牆」屬性（例如暖胡桃免釘牆壁掛層架、無線充電夾式壁燈、無痕掛勾胡桃木掛鏡），皆附贈不傷牆面的專用無痕五金或夾具；你也可以到「佈置提案」切換至「小坪數整區改造（6–10坪）」查看專為租屋族設計的實景擺法。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Q3. 玻璃燈具或陶盆運送破損怎麼處理？無電梯公寓會協助搬運嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              所有玻璃燈罩、陶盆、掛鏡與大型暖木家具均採多層防撞加強包裝與專車配送。若開箱發現運送破損，請於簽收日起 48 小時內提供開箱照片／影片聯繫客服，我們將免費補寄新品。無電梯公寓 1–2 樓免收樓層費，3 樓（含）以上大型家具由專人協助搬運上樓，每層酌收 NT$ 100。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Q4. zipp cozy VIP Club 的延伸提案、折扣碼與每月會員禮怎麼使用？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              你可以先於「佈置提案」自由逛完所有公開提案，再於提案詳情提示或頁面下方 VIP 體驗區點擊「一鍵體驗 VIP」（或輸入體驗碼 <strong>ZIPPVIP</strong>），即可即時解鎖延伸風格提案並取得專屬折扣碼 <strong>ZIPP100</strong>（購物車結帳輸入現折 NT$ 100），同時查看當月會員禮領取方式。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Q5. 退換貨政策與自創預購商品的取消規範為何？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              現貨選物享簽收日起 7 天鑑賞期（非試用期），商品須保持全新未組裝與完整原箱包裝即可申請退換貨；自創品牌預購款因採批次手工木作與上釉，下單後 24 小時內可免費取消或修改，超過 24 小時進入排程後恕不接受無故取消，敬請下單前確認詳情頁之長寬高尺寸規格。
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">zipp cozy</p>
+          <p class="footer-desc">
+            結合韓系暖木復古、植栽生活感與小坪數微極繁美學的軟裝提案與選物品牌，讓每個家的角落都值得被鏡頭記錄。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">網站導覽</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">首頁</a></li>
+            <li><a href="./proposals.html">佈置提案</a></li>
+            <li><a href="./shop.html">精選商品</a></li>
+            <li><a href="./contact.html">運送與預約</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">顧客服務</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html#shipping">運費與免運門檻</a></li>
+            <li><a href="./contact.html#booking">軟裝諮詢預約</a></li>
+            <li><a href="./contact.html#faq">色差與免釘牆 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">社群與聯絡</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html#channels">Instagram｜@zippcozy.home</a></li>
+            <li><a href="./contact.html#channels">Facebook｜zipp cozy 居家軟裝選物</a></li>
+            <li><a href="./contact.html#channels">官方 LINE｜@zippcozy</a></li>
+            <li>客服時段｜週一至週五 10:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 zipp cozy. All rights reserved.</span>
+        <span>暖奶油米白 × 復古焦糖胡桃 × 苔蘚植栽綠</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 全站共用詳情彈窗 -->
+  <div class="modal-backdrop" id="detailModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="關閉視窗">&times;</button>
+      <div class="modal-content" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 全站共用右側購物車抽屜 -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="購物車抽屜">
+      <div class="cart-drawer__head">
+        <h2 class="cart-drawer__title">購物車清單</h2>
+        <button type="button" class="cart-drawer__close" id="cartClose" aria-label="關閉購物車">&times;</button>
+      </div>
+      <div class="cart-drawer__body" id="cartBody"></div>
+      <div class="cart-drawer__foot" id="cartFoot"></div>
+    </aside>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

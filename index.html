@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>zipp cozy｜韓系暖木復古軟裝提案與選物官網</title>
+  <meta name="description" content="zipp cozy 結合韓系暖木復古風、植栽生活感與小坪數微極繁美學，一站式提供居家軟裝佈置提案、自創與嚴選居家單品，以及軟裝設計師諮詢服務。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="home">
+  <!-- 全站共用導覽列 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="./index.html">
+        zipp cozy<span class="brand-logo__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主導覽列">
+        <a class="nav-link is-active" href="./index.html" aria-current="page">首頁</a>
+        <a class="nav-link" href="./proposals.html">佈置提案</a>
+        <a class="nav-link" href="./shop.html">精選商品</a>
+        <a class="nav-link" href="./contact.html">運送與預約</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="開啟購物車">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+            <path d="M6 6L5 3H2"></path>
+          </svg>
+          <span>購物車</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="開啟導覽選單">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 區塊一：Hero 品牌主視覺 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Korean Vintage Wood × Botanical Cozy</span>
+          <h1 class="hero-title">把午後暖木與綠意，<br>完整搬進你的日常角落。</h1>
+          <p class="hero-lead">
+            zipp cozy 專為熱愛居家陳設與生活拍攝的你，打造色溫統一的韓系暖木復古提案與精選單品——從免釘牆租屋小物到小宅整區軟裝，看對眼就能安心帶回自家畫面。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="./shop.html">逛精選商品</a>
+            <a class="btn btn--outline" href="./proposals.html">看風格佈置提案</a>
+          </div>
+          <div class="hero-metrics" aria-label="品牌核心特色">
+            <div>
+              <p class="hero-metric__value">30% / 70%</p>
+              <p class="hero-metric__label">自創設計 × 嚴選品類</p>
+            </div>
+            <div>
+              <p class="hero-metric__value">2700K–4000K</p>
+              <p class="hero-metric__label">全站標註光源色溫參考</p>
+            </div>
+            <div>
+              <p class="hero-metric__value">6–22 坪</p>
+              <p class="hero-metric__label">租屋免釘牆至小宅全覆蓋</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img src="./images/hero-living.jpg" alt="zipp cozy 韓系暖木復古與植栽生活感客廳實景，搭配胡桃木邊櫃、百褶桌燈與琴葉榕">
+          <figcaption class="hero-caption">
+            <span>焦糖胡桃木 × 復古苔蘚綠 × 2700K 午後暖光</span>
+            <a class="text-link" href="./proposals.html">Shop the Look →</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 區塊二：熱門風格提案精選 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Style Proposals</span>
+            <h2 class="section-title">熱門風格佈置提案</h2>
+            <p class="section-desc">從 1 坪玄關、6 坪租屋免釘牆到 20 坪小宅客廳，點開實景即可直接對照本案單品與燈光色溫。</p>
+          </div>
+          <a class="text-link" href="./proposals.html">瀏覽全部提案 →</a>
+        </div>
+
+        <div class="proposals-grid" id="homeProposalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 區塊三：主打精選商品 -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Curated &amp; Original</span>
+            <h2 class="section-title">主打精選商品</h2>
+            <p class="section-desc">統一篩選暖胡桃與焦糖木色調，每件單品皆標註木色色點與空間適配建議，不再擔心買回家顏色打架。</p>
+          </div>
+          <a class="text-link" href="./shop.html">查看全系列 12 件選物 →</a>
+        </div>
+
+        <div class="products-grid" id="homeProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 區塊四：軟裝設計師接案小型入口區塊（版面占比 10%） -->
+    <section class="section section--compact">
+      <div class="container">
+        <article class="studio-cta">
+          <div class="studio-cta__content">
+            <span class="eyebrow">Soft Furnishing Studio</span>
+            <h2 class="studio-cta__title">需要設計師協助規劃整區比例與拍攝場景？</h2>
+            <p class="studio-cta__desc">
+              除線上選物外，我們亦提供少量名額的 1 對 1 軟裝佈置諮詢與到府接案服務，適合 15 坪以上小宅、個人工作室或品牌拍攝空間。
+            </p>
+          </div>
+          <a class="btn btn--outline" href="./contact.html#booking">預約軟裝諮詢</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 區塊五：全站共用頁尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">zipp cozy</p>
+          <p class="footer-desc">
+            結合韓系暖木復古、植栽生活感與小坪數微極繁美學的軟裝提案與選物品牌，讓每個家的角落都值得被鏡頭記錄。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">網站導覽</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">首頁</a></li>
+            <li><a href="./proposals.html">佈置提案</a></li>
+            <li><a href="./shop.html">精選商品</a></li>
+            <li><a href="./contact.html">運送與預約</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">顧客服務</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html#shipping">運費與免運門檻</a></li>
+            <li><a href="./contact.html#booking">軟裝諮詢預約</a></li>
+            <li><a href="./contact.html#faq">色差與免釘牆 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">社群與聯絡</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html#channels">Instagram｜@zippcozy.home</a></li>
+            <li><a href="./contact.html#channels">Facebook｜zipp cozy 居家軟裝選物</a></li>
+            <li><a href="./contact.html#channels">官方 LINE｜@zippcozy</a></li>
+            <li>客服時段｜週一至週五 10:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 zipp cozy. All rights reserved.</span>
+        <span>暖奶油米白 × 復古焦糖胡桃 × 苔蘚植栽綠</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 全站共用詳情彈窗 -->
+  <div class="modal-backdrop" id="detailModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="關閉視窗">&times;</button>
+      <div class="modal-content" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 全站共用右側購物車抽屜 -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="購物車抽屜">
+      <div class="cart-drawer__head">
+        <h2 class="cart-drawer__title">購物車清單</h2>
+        <button type="button" class="cart-drawer__close" id="cartClose" aria-label="關閉購物車">&times;</button>
+      </div>
+      <div class="cart-drawer__body" id="cartBody"></div>
+      <div class="cart-drawer__foot" id="cartFoot"></div>
+    </aside>
+  </div>
+
+  <!-- 輕量頁內通知區 -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

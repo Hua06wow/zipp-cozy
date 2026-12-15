@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>佈置提案｜zipp cozy 韓系暖木復古軟裝靈感牆</title>
+  <meta name="description" content="探索 zipp cozy 的 Pinterest 風格居家佈置提案，涵蓋大型空間軟裝、小坪數整區改造與桌面局部佈置，點開即看 Shop the Look 同款單品清單。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="proposals">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="./index.html">
+        zipp cozy<span class="brand-logo__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主導覽列">
+        <a class="nav-link" href="./index.html">首頁</a>
+        <a class="nav-link is-active" href="./proposals.html" aria-current="page">佈置提案</a>
+        <a class="nav-link" href="./shop.html">精選商品</a>
+        <a class="nav-link" href="./contact.html">運送與預約</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="開啟購物車">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+            <path d="M6 6L5 3H2"></path>
+          </svg>
+          <span>購物車</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="開啟導覽選單">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Pinterest-Style Inspiration Wall</span>
+        <h1 class="page-banner__title">居家軟裝佈置提案</h1>
+        <p class="page-banner__desc">
+          依空間坪數自由瀏覽實景靈感。點擊任一張提案圖片，即可檢視「Shop the Look」本案使用單品清單、建議燈具色溫與免釘牆配置筆記，一鍵加入購物車或前往合作賣場。
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <!-- 空間規模分類切換列 -->
+        <div class="filter-toolbar" aria-label="空間規模篩選">
+          <div class="filter-row">
+            <div class="filter-group" id="proposalScaleFilters" role="tablist" aria-label="提案空間規模">
+              <span class="filter-group__label">空間規模</span>
+              <button type="button" class="filter-btn is-active" data-scale="all" role="tab" aria-selected="true">全部提案</button>
+              <button type="button" class="filter-btn" data-scale="large" role="tab" aria-selected="false">大型空間軟裝（15坪以上）</button>
+              <button type="button" class="filter-btn" data-scale="small" role="tab" aria-selected="false">小坪數整區改造（6–10坪）</button>
+              <button type="button" class="filter-btn" data-scale="desk" role="tab" aria-selected="false">桌面與局部角落佈置</button>
+            </div>
+            <span class="result-count" id="proposalResultCount">顯示 6 組公開提案</span>
+          </div>
+        </div>
+
+        <!-- 公開佈置提案多欄牆（零阻礙瀏覽） -->
+        <div class="proposals-grid" id="publicProposalsGrid"></div>
+
+        <!-- VIP 延伸風格提案區（集中於提案頁下方） -->
+        <section class="vip-section" id="vipSection" aria-labelledby="vipSectionTitle">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">zipp cozy VIP Club</span>
+              <h2 class="section-title" id="vipSectionTitle">VIP 延伸深度風格提案</h2>
+              <p class="section-desc">
+                想要看更進階的居家拍攝光影動線拆解、全室配色表，以及領取每月會員禮與專屬折扣？開啟下方 VIP 體驗模式即可即時解鎖。
+              </p>
+            </div>
+          </div>
+
+          <div id="vipControlContainer"></div>
+          <div class="proposals-grid" id="vipProposalsGrid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">zipp cozy</p>
+          <p class="footer-desc">
+            結合韓系暖木復古、植栽生活感與小坪數微極繁美學的軟裝提案與選物品牌，讓每個家的角落都值得被鏡頭記錄。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">網站導覽</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html">首頁</a></li>
+            <li><a href="./proposals.html">佈置提案</a></li>
+            <li><a href="./shop.html">精選商品</a></li>
+            <li><a href="./contact.html">運送與預約</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">顧客服務</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html#shipping">運費與免運門檻</a></li>
+            <li><a href="./contact.html#booking">軟裝諮詢預約</a></li>
+            <li><a href="./contact.html#faq">色差與免釘牆 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">社群與聯絡</h3>
+          <ul class="footer-links">
+            <li><a href="./contact.html#channels">Instagram｜@zippcozy.home</a></li>
+            <li><a href="./contact.html#channels">Facebook｜zipp cozy 居家軟裝選物</a></li>
+            <li><a href="./contact.html#channels">官方 LINE｜@zippcozy</a></li>
+            <li>客服時段｜週一至週五 10:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 zipp cozy. All rights reserved.</span>
+        <span>暖奶油米白 × 復古焦糖胡桃 × 苔蘚植栽綠</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 全站共用詳情彈窗 -->
+  <div class="modal-backdrop" id="detailModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+      <button type="button" class="modal-close" id="detailModalClose" aria-label="關閉視窗">&times;</button>
+      <div class="modal-content" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 全站共用右側購物車抽屜 -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="購物車抽屜">
+      <div class="cart-drawer__head">
+        <h2 class="cart-drawer__title">購物車清單</h2>
+        <button type="button" class="cart-drawer__close" id="cartClose" aria-label="關閉購物車">&times;</button>
+      </div>
+      <div class="cart-drawer__body" id="cartBody"></div>
+      <div class="cart-drawer__foot" id="cartFoot"></div>
+    </aside>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

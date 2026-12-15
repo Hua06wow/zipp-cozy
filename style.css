@@ -8,6 +8,7 @@
   /* 核心 3 色票（方案 A） */
   --color-bg: #F6F1E9;           /* 暖奶油米白基底 */
   --color-primary: #5C3D2E;      /* 復古焦糖核桃木主色 */
+  --color-accent: #556B4E;       /* 復古苔蘚植栽綠強調色 */
 
   /* 系統衍生輔助色 */
   --color-primary-hover: #493024;
